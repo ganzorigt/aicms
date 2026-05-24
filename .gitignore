@@ -1,0 +1,35 @@
+# Dependencies
+aicms-api/vendor/
+aicms-web/node_modules/
+
+# Environment
+aicms-api/.env
+
+# Laravel
+aicms-api/storage/app/*
+aicms-api/storage/framework/cache/*
+aicms-api/storage/framework/sessions/*
+aicms-api/storage/framework/views/*
+aicms-api/storage/framework/testing/*
+aicms-api/storage/logs/*
+!aicms-api/storage/app/.gitignore
+!aicms-api/storage/framework/.gitignore
+!aicms-api/storage/logs/.gitignore
+
+# Database
+*.sqlite
+
+# Build
+aicms-web/dist/
+aicms-web/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
